@@ -1,0 +1,243 @@
+Log: Log file open, 03/22/26 07:30:42
+Init: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+DevConfig: GConfig::Find has loaded file:  ..\..\Engine\Config\ConsoleVariables.ini
+Init: Version: 10897
+Init: Epic Internal: 0
+Init: Compiled (32-bit): Feb 13 2013 11:16:29
+Init: Changelist: 1532151
+Init: Command line: make -full
+Init: Base directory: D:\TgUDK\Binaries\Win32\
+[0000.91] Init: Computer: DESKTOP-1M92ACP
+[0000.91] Init: User: josia
+[0000.91] Init: CPU Page size=4096, Processors=16
+[0000.91] Init: High frequency timer resolution =10.000000 MHz
+[0000.91] Init: Memory total: Physical=31.9GB (32GB approx) Pagefile=33.9GB Virtual=4.0GB
+[0000.91] Log: Steam Client API Disabled!
+[0000.94] Init: WinSock: I am DESKTOP-1M92ACP (26.94.241.254:0)
+[0000.94] Init: Presizing for 0 objects not considered by GC, pre-allocating 0 bytes.
+[0000.95] Init: Object subsystem initialized
+[0000.96] Log: Last hardware survey: Ver=-1, Date=0. Uploading again.
+[0002.28] Log: Found D3D11 adapter 0: NVIDIA GeForce RTX 3060
+[0002.28] Log: Adapter has 3072MB of dedicated video memory, 0MB of dedicated system memory, and 1023MB of shared system memory
+[0002.31] Log: Found D3D11 adapter 1: Microsoft Basic Render Driver
+[0002.31] Log: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 4095MB of shared system memory
+[0002.34] Log: Shader platform (RHI): PC-D3D-SM3
+[0002.67] Log: Failed to upload UDK hardware survey to http://et.epicgames.com/PostUDKSurveyHandler.ashx in 1.47 seconds.
+[0002.67] Log: PhysX GPU Support: DISABLED
+[0002.77] Init: Initializing FaceFX...
+[0002.77] Init: FaceFX 1.7.4 initialized.
+[0002.83] Init: Version: 10897
+[0002.83] Init: Epic Internal: 0
+[0002.83] Init: Compiled (32-bit): Feb 13 2013 11:14:48
+[0002.83] Init: Command line:  -full
+[0002.83] Init: Base directory: D:\TgUDK\Binaries\Win32\
+[0002.83] Init: Character set: Unicode
+[0002.83] Log: Executing Class UnrealEd.MakeCommandlet
+[0002.83] Init: UEngine initialized
+[0002.83] Heading: --------------------Core - Release--------------------
+[0002.83] Log: Analyzing...
+[0002.85] Log: Loading global macros for Core
+[0002.95] Log: Success: Compiled 3054 line(s), 498 statement(s).
+
+[0002.95] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\Core.u'
+[0002.97] Log: Save=23.215600
+[0002.97] Log: Moving '..\..\UDKGame\Script\Core_save.tmp' to '..\..\UDKGame\Script\Core.u'
+[0002.97] Heading: --------------------Engine - Release--------------------
+[0002.98] Log: Analyzing...
+[0002.99] Log: Loading global macros for Engine
+[0005.21] Log: Undefining macro 'INCLUDE_GAME_STATS' at line 11
+[0013.25] Log: Success: Compiled 173915 line(s), 19422 statement(s).
+
+[0013.25] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\Engine.u'
+[0013.62] Log: Save=376.505900
+[0013.62] Log: Moving '..\..\UDKGame\Script\Engine_save.tmp' to '..\..\UDKGame\Script\Engine.u'
+[0013.62] Heading: --------------------IpDrv - Release--------------------
+[0013.62] Log: Analyzing...
+[0013.64] Log: Loading global macros for IpDrv
+[0014.35] Log: Success: Compiled 22426 line(s), 1995 statement(s).
+
+[0014.35] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\IpDrv.u'
+[0014.38] Log: Save=34.239000
+[0014.38] Log: Moving '..\..\UDKGame\Script\IpDrv_save.tmp' to '..\..\UDKGame\Script\IpDrv.u'
+[0014.38] Heading: --------------------GFxUI - Release--------------------
+[0014.38] Log: Analyzing...
+[0014.39] Log: Loading global macros for GFxUI
+[0014.55] Log: Success: Compiled 1750 line(s), 326 statement(s).
+
+[0014.55] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\GFxUI.u'
+[0014.56] Log: Save=13.985800
+[0014.56] Log: Moving '..\..\UDKGame\Script\GFxUI_save.tmp' to '..\..\UDKGame\Script\GFxUI.u'
+[0014.56] Heading: --------------------GameFramework - Release--------------------
+[0014.56] Log: Analyzing...
+[0014.57] Log: Loading global macros for GameFramework
+[0015.56] Log: Success: Compiled 23901 line(s), 2529 statement(s).
+
+[0015.57] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\GameFramework.u'
+[0015.62] Log: Save=57.800500
+[0015.62] Log: Moving '..\..\UDKGame\Script\GameFramework_save.tmp' to '..\..\UDKGame\Script\GameFramework.u'
+[0015.62] Heading: --------------------UnrealEd - Release--------------------
+[0015.62] Log: Analyzing...
+[0015.63] Log: Loading global macros for UnrealEd
+[0017.05] Log: Success: Compiled 10589 line(s), 1113 statement(s).
+
+[0017.05] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\UnrealEd.u'
+[0017.08] Log: Save=29.205700
+[0017.08] Log: Moving '..\..\UDKGame\Script\UnrealEd_save.tmp' to '..\..\UDKGame\Script\UnrealEd.u'
+[0017.08] Heading: --------------------GFxUIEditor - Release--------------------
+[0017.08] Log: Analyzing...
+[0017.09] Log: Loading global macros for GFxUIEditor
+[0017.11] Log: Success: Compiled 237 line(s), 12 statement(s).
+
+[0017.11] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\GFxUIEditor.u'
+[0017.12] Log: Save=8.750800
+[0017.12] Log: Moving '..\..\UDKGame\Script\GFxUIEditor_save.tmp' to '..\..\UDKGame\Script\GFxUIEditor.u'
+[0017.12] Heading: --------------------WinDrv - Release--------------------
+[0017.12] Log: Analyzing...
+[0017.13] Log: Loading global macros for WinDrv
+[0017.17] Log: Success: Compiled 407 line(s), 66 statement(s).
+
+[0017.17] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\WinDrv.u'
+[0017.18] Log: Save=7.275100
+[0017.18] Log: Moving '..\..\UDKGame\Script\WinDrv_save.tmp' to '..\..\UDKGame\Script\WinDrv.u'
+[0017.18] Heading: --------------------OnlineSubsystemPC - Release--------------------
+[0017.18] Log: Analyzing...
+[0017.19] Log: Loading global macros for OnlineSubsystemPC
+[0017.21] Log: Success: Compiled 2013 line(s), 228 statement(s).
+
+[0017.21] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\OnlineSubsystemPC.u'
+[0017.22] Log: Save=11.665900
+[0017.22] Log: Moving '..\..\UDKGame\Script\OnlineSubsystemPC_save.tmp' to '..\..\UDKGame\Script\OnlineSubsystemPC.u'
+[0017.22] Heading: --------------------OnlineSubsystemSteamworks - Release--------------------
+[0017.22] Log: Analyzing...
+[0017.23] Log: Loading global macros for OnlineSubsystemSteamworks
+[0017.30] Log: Success: Compiled 5464 line(s), 530 statement(s).
+
+[0017.30] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\OnlineSubsystemSteamworks.u'
+[0017.31] Log: Save=14.496200
+[0017.31] Log: Moving '..\..\UDKGame\Script\OnlineSubsystemSteamworks_save.tmp' to '..\..\UDKGame\Script\OnlineSubsystemSteamworks.u'
+[0017.31] Heading: --------------------OnlineSubsystemGameCenter - Release--------------------
+[0017.31] Log: Analyzing...
+[0017.33] Log: Loading global macros for OnlineSubsystemGameCenter
+[0017.36] Log: Success: Compiled 3430 line(s), 405 statement(s).
+
+[0017.36] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\OnlineSubsystemGameCenter.u'
+[0017.37] Log: Save=12.451000
+[0017.37] Log: Moving '..\..\UDKGame\Script\OnlineSubsystemGameCenter_save.tmp' to '..\..\UDKGame\Script\OnlineSubsystemGameCenter.u'
+[0017.37] Heading: --------------------SubstanceAir - Release--------------------
+[0017.37] Log: Analyzing...
+[0017.38] Log: Loading global macros for SubstanceAir
+[0017.46] Log: Success: Compiled 308 line(s), 51 statement(s).
+
+[0017.46] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\SubstanceAir.u'
+[0017.47] Log: Save=9.367200
+[0017.47] Log: Moving '..\..\UDKGame\Script\SubstanceAir_save.tmp' to '..\..\UDKGame\Script\SubstanceAir.u'
+[0017.47] Heading: --------------------SubstanceAirEd - Release--------------------
+[0017.47] Log: Analyzing...
+[0017.48] Log: Loading global macros for SubstanceAirEd
+[0017.50] Log: Success: Compiled 102 line(s), 5 statement(s).
+
+[0017.50] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\SubstanceAirEd.u'
+[0017.51] Log: Save=8.944900
+[0017.51] Log: Moving '..\..\UDKGame\Script\SubstanceAirEd_save.tmp' to '..\..\UDKGame\Script\SubstanceAirEd.u'
+[0017.51] Heading: --------------------CustomGame - Release--------------------
+[0017.52] Log: Analyzing...
+[0017.52] Log: Loading global macros for CustomGame
+[0017.53] Log: Success: Compiled 27 line(s), 5 statement(s).
+
+[0017.53] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\CustomGame.u'
+[0017.55] Log: Save=17.213200
+[0017.55] Log: Moving '..\..\UDKGame\Script\CustomGame_save.tmp' to '..\..\UDKGame\Script\CustomGame.u'
+[0017.55] Heading: --------------------UDKBase - Release--------------------
+[0017.55] Log: Analyzing...
+[0017.55] Log: Loading global macros for UDKBase
+[0018.42] Log: Success: Compiled 10417 line(s), 1605 statement(s).
+
+[0018.42] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\UDKBase.u'
+[0018.47] Log: Save=54.949800
+[0018.47] Log: Moving '..\..\UDKGame\Script\UDKBase_save.tmp' to '..\..\UDKGame\Script\UDKBase.u'
+[0018.48] Heading: --------------------AkAudio - Release--------------------
+[0018.48] Log: Analyzing...
+[0018.49] Log: Loading global macros for AkAudio
+[0018.61] Log: Success: Compiled 147 line(s), 45 statement(s).
+
+[0018.61] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\AkAudio.u'
+[0018.63] Log: Save=13.939100
+[0018.63] Log: Moving '..\..\UDKGame\Script\AkAudio_save.tmp' to '..\..\UDKGame\Script\AkAudio.u'
+[0018.63] Heading: --------------------PlatformCommon - Release--------------------
+[0018.63] Log: Analyzing...
+[0018.64] Log: Loading global macros for PlatformCommon
+[0018.95] Log: Success: Compiled 1986 line(s), 522 statement(s).
+
+[0018.95] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\PlatformCommon.u'
+[0018.98] Log: Save=30.838200
+[0018.98] Log: Moving '..\..\UDKGame\Script\PlatformCommon_save.tmp' to '..\..\UDKGame\Script\PlatformCommon.u'
+[0018.99] Heading: --------------------TgGame - Release--------------------
+[0018.99] Log: Analyzing...
+[0019.00] Log: Loading global macros for TgGame
+[0020.48] Warning: D:\TgUDK\Development\Src\TgGame\Classes\TgGame_Mission.uc(11) : Warning, Variable declaration: 'm_bFirstBloodAwarded' conflicts with previously defined field in 'TgGame'
+[0020.48] Warning: D:\TgUDK\Development\Src\TgGame\Classes\TgGame_Mission.uc(14) : Warning, Variable declaration: 'm_bUseKillEmotes' conflicts with previously defined field in 'TgGame'
+[0020.48] Warning: D:\TgUDK\Development\Src\TgGame\Classes\TgGame_Mission.uc(15) : Warning, Variable declaration: 'm_bNotifyKillCombos' conflicts with previously defined field in 'TgGame'
+[0020.50] Warning: D:\TgUDK\Development\Src\TgGame\Classes\TgSkeletalMeshComponent.uc(52) : Warning, Invalid property value in defaults:         MaterialsToReset=none
+[0020.50] Warning: D:\TgUDK\Development\Src\TgGame\Classes\TgSkeletalMeshComponent.uc(53) : Warning, Invalid property value in defaults:         CurrentModifiedMICs=none
+[0020.51] Log: Success: Compiled 3497 line(s), 1103 statement(s).
+
+[0020.51] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\TgGame.u'
+[0020.57] Log: Save=64.102500
+[0020.57] Log: Moving '..\..\UDKGame\Script\TgGame_save.tmp' to '..\..\UDKGame\Script\TgGame.u'
+[0020.57] Heading: --------------------TgClient - Release--------------------
+[0020.57] Log: Analyzing...
+[0020.58] Log: Loading global macros for TgClient
+[0020.63] Warning: D:\TgUDK\Development\Src\TgClient\Classes\TgModLobbyHUD.uc(9) : Warning, ImportText (m_ScenePreloads): Unknown member nmName in: (nDepth=24,nmName="UILogin",sPath="..\\Login\\loginn.swf")
+[0020.63] Log: Success: Compiled 91 line(s), 24 statement(s).
+
+[0020.63] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\TgClient.u'
+[0020.65] Log: Save=17.394400
+[0020.65] Log: Moving '..\..\UDKGame\Script\TgClient_save.tmp' to '..\..\UDKGame\Script\TgClient.u'
+[0020.65] Heading: --------------------TgMod - Release--------------------
+[0020.65] Log: Analyzing...
+[0020.66] Log: Loading global macros for TgMod
+[0020.69] Log: Success: Compiled 573 line(s), 50 statement(s).
+
+[0020.69] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\TgMod.u'
+[0020.70] Log: Save=14.913100
+[0020.70] Log: Moving '..\..\UDKGame\Script\TgMod_save.tmp' to '..\..\UDKGame\Script\TgMod.u'
+[0020.70] Heading: --------------------Script - Release--------------------
+[0020.70] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\Script\Classes\*.uc
+[0020.70] Heading: --------------------TgMod.uc - Release--------------------
+[0020.70] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod.uc\Classes\*.uc
+[0020.70] Heading: --------------------TgMutator.uc - Release--------------------
+[0020.70] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMutator.uc\Classes\*.uc
+[0020.70] Heading: --------------------TgMod_DynamicMeshActor.uc - Release--------------------
+[0020.71] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod_DynamicMeshActor.uc\Classes\*.uc
+[0020.71] Heading: --------------------TgSeqAct_DebugLog.uc - Release--------------------
+[0020.71] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgSeqAct_DebugLog.uc\Classes\*.uc
+[0020.71] Heading: --------------------TgModEngine.uc - Release--------------------
+[0020.71] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModEngine.uc\Classes\*.uc
+[0020.71] Heading: --------------------TgModGameViewportClient.uc - Release--------------------
+[0020.71] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModGameViewportClient.uc\Classes\*.uc
+[0020.75] Log: 
+[0020.75] Log: Warning/Error Summary
+[0020.75] Log: ---------------------
+[0020.75] Log: D:\TgUDK\Development\Src\TgGame\Classes\TgGame_Mission.uc(11) : Warning, Variable declaration: 'm_bFirstBloodAwarded' conflicts with previously defined field in 'TgGame'
+[0020.75] Log: D:\TgUDK\Development\Src\TgGame\Classes\TgGame_Mission.uc(14) : Warning, Variable declaration: 'm_bUseKillEmotes' conflicts with previously defined field in 'TgGame'
+[0020.75] Log: D:\TgUDK\Development\Src\TgGame\Classes\TgGame_Mission.uc(15) : Warning, Variable declaration: 'm_bNotifyKillCombos' conflicts with previously defined field in 'TgGame'
+[0020.75] Log: D:\TgUDK\Development\Src\TgGame\Classes\TgSkeletalMeshComponent.uc(52) : Warning, Invalid property value in defaults:         MaterialsToReset=none
+[0020.75] Log: D:\TgUDK\Development\Src\TgGame\Classes\TgSkeletalMeshComponent.uc(53) : Warning, Invalid property value in defaults:         CurrentModifiedMICs=none
+[0020.75] Log: D:\TgUDK\Development\Src\TgClient\Classes\TgModLobbyHUD.uc(9) : Warning, ImportText (m_ScenePreloads): Unknown member nmName in: (nDepth=24,nmName="UILogin",sPath="..\\Login\\loginn.swf")
+[0020.75] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\Script\Classes\*.uc
+[0020.75] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod.uc\Classes\*.uc
+[0020.75] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMutator.uc\Classes\*.uc
+[0020.75] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod_DynamicMeshActor.uc\Classes\*.uc
+[0020.75] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgSeqAct_DebugLog.uc\Classes\*.uc
+[0020.76] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModEngine.uc\Classes\*.uc
+[0020.76] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModGameViewportClient.uc\Classes\*.uc
+[0020.76] Log: 
+[0020.76] Log: Success - 0 error(s), 13 warning(s)
+[0020.76] Log: 
+Execution of commandlet took:  17.93 seconds
+[0020.76] Exit: Preparing to exit.
+[0020.79] Exit: Object subsystem successfully closed.
+[0020.79] Log: Shutting down FaceFX...
+[0020.79] Log: FaceFX shutdown.
+[0020.79] Exit: Exiting.
+[0020.79] Log: Log file closed, 03/22/26 07:31:02

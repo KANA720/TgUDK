@@ -1,0 +1,151 @@
+Log: Log file open, 03/19/26 20:45:29
+Init: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+DevConfig: GConfig::Find has loaded file:  ..\..\Engine\Config\ConsoleVariables.ini
+Init: Version: 10897
+Init: Epic Internal: 0
+Init: Compiled (32-bit): Feb 13 2013 11:16:29
+Init: Changelist: 1532151
+Init: Command line: editor
+Init: Base directory: D:\TgUDK\Binaries\Win32\
+[0001.28] Log: Deleting old log file Launch-backup-2026.02.13-00.57.17.log
+[0001.30] Log: Deleting old log file Launch-backup-2026.02.13-00.58.43.log
+[0001.31] Log: Deleting old log file Launch-backup-2026.02.13-01.02.27.log
+[0001.33] Log: Deleting old log file Launch-backup-2026.02.13-01.03.27.log
+[0001.34] Log: Deleting old log file Launch-backup-2026.02.13-01.04.03.log
+[0001.36] Log: Deleting old log file Launch-backup-2026.02.13-01.04.57.log
+[0001.37] Log: Deleting old log file Launch-backup-2026.02.13-01.05.45.log
+[0001.38] Log: Deleting old log file Launch-backup-2026.02.13-01.10.56.log
+[0001.39] Log: Deleting old log file Launch-backup-2026.02.13-01.14.03.log
+[0001.41] Log: Deleting old log file Launch-backup-2026.02.13-01.18.29.log
+[0001.42] Log: Deleting old log file Launch-backup-2026.02.13-01.19.59.log
+[0001.44] Log: Deleting old log file Launch-backup-2026.02.13-01.22.02.log
+[0001.44] Log: Deleting old log file Launch-backup-2026.02.13-01.32.35.log
+[0001.45] Log: Deleting old log file Launch-backup-2026.02.13-01.33.09.log
+[0001.46] Log: Deleting old log file Launch-backup-2026.03.19-20.45.29.log
+[0001.46] Init: Computer: DESKTOP-1M92ACP
+[0001.46] Init: User: josia
+[0001.46] Init: CPU Page size=4096, Processors=16
+[0001.46] Init: High frequency timer resolution =10.000000 MHz
+[0001.46] Init: Memory total: Physical=31.9GB (32GB approx) Pagefile=33.9GB Virtual=4.0GB
+[0001.46] Log: Steam Client API Disabled!
+[0001.54] Init: WinSock: I am DESKTOP-1M92ACP (26.94.241.254:0)
+[0001.54] Init: Presizing for 0 objects not considered by GC, pre-allocating 0 bytes.
+[0001.58] Init: Object subsystem initialized
+[0001.60] Log: Last hardware survey: Ver=10897, Date=20260213. Uploading again.
+[0002.99] Log: Failed to upload UDK hardware survey to http://et.epicgames.com/PostUDKSurveyHandler.ashx in 1.32 seconds.
+[0002.99] Log: SystemSettings based on: SystemSettings
+[0003.17] Log: Found D3D11 adapter 0: NVIDIA GeForce RTX 3060
+[0003.17] Log: Adapter has 3072MB of dedicated video memory, 0MB of dedicated system memory, and 1023MB of shared system memory
+[0003.18] Log: Found D3D11 adapter 1: Microsoft Basic Render Driver
+[0003.18] Log: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 4095MB of shared system memory
+[0003.21] Log: Shader platform (RHI): PC-D3D-SM3
+[0026.83] Log: PhysX GPU Support: DISABLED
+[0027.12] Init: Initializing FaceFX...
+[0027.12] Init: FaceFX 1.7.4 initialized.
+[0027.18] Init: Version: 10897
+[0027.18] Init: Epic Internal: 0
+[0027.18] Init: Compiled (32-bit): Feb 13 2013 11:14:48
+[0027.18] Init: Command line: 
+[0027.18] Init: Base directory: D:\TgUDK\Binaries\Win32\
+[0027.18] Init: Character set: Unicode
+[0027.18] Log: Executing Class UnrealEd.MakeCommandlet
+[0027.20] Init: UEngine initialized
+[0027.29] Heading: --------------------Core - Release--------------------
+[0027.29] Log: New File, Existing Package (Package Untitled_0, Package Core)
+[0027.32] Log: Loading global macros for Core
+[0027.34] Heading: --------------------Engine - Release--------------------
+[0027.37] Log: New File, Existing Package (Package Untitled_1, Package Engine)
+[0029.37] Log: Loading global macros for Engine
+[0029.62] Heading: --------------------IpDrv - Release--------------------
+[0029.63] Log: New File, Existing Package (Package Untitled_2, Package IpDrv)
+[0029.70] Log: Loading global macros for IpDrv
+[0029.72] Heading: --------------------GFxUI - Release--------------------
+[0029.73] Log: New File, Existing Package (Package Untitled_3, Package GFxUI)
+[0029.74] Log: Loading global macros for GFxUI
+[0029.75] Heading: --------------------GameFramework - Release--------------------
+[0029.75] Log: New File, Existing Package (Package Untitled_4, Package GameFramework)
+[0029.87] Log: Loading global macros for GameFramework
+[0029.92] Heading: --------------------UnrealEd - Release--------------------
+[0029.93] Log: New File, Existing Package (Package Untitled_5, Package UnrealEd)
+[0029.97] Log: Loading global macros for UnrealEd
+[0029.99] Heading: --------------------GFxUIEditor - Release--------------------
+[0029.99] Log: New File, Existing Package (Package Untitled_6, Package GFxUIEditor)
+[0029.99] Log: Loading global macros for GFxUIEditor
+[0029.99] Heading: --------------------WinDrv - Release--------------------
+[0029.99] Log: New File, Existing Package (Package Untitled_7, Package WinDrv)
+[0030.00] Log: Loading global macros for WinDrv
+[0030.00] Heading: --------------------OnlineSubsystemPC - Release--------------------
+[0030.00] Log: New File, Existing Package (Package Untitled_8, Package onlinesubsystempc)
+[0030.01] Log: Loading global macros for OnlineSubsystemPC
+[0030.02] Heading: --------------------OnlineSubsystemSteamworks - Release--------------------
+[0030.02] Log: New File, Existing Package (Package Untitled_9, Package OnlineSubsystemSteamworks)
+[0030.05] Log: Loading global macros for OnlineSubsystemSteamworks
+[0030.07] Heading: --------------------OnlineSubsystemGameCenter - Release--------------------
+[0030.07] Log: New File, Existing Package (Package Untitled_10, Package onlinesubsystemgamecenter)
+[0030.09] Log: Loading global macros for OnlineSubsystemGameCenter
+[0030.09] Heading: --------------------SubstanceAir - Release--------------------
+[0030.10] Log: New File, Existing Package (Package Untitled_11, Package SubstanceAir)
+[0030.10] Log: Loading global macros for SubstanceAir
+[0030.10] Heading: --------------------SubstanceAirEd - Release--------------------
+[0030.10] Log: New File, Existing Package (Package Untitled_12, Package SubstanceAirEd)
+[0030.11] Log: Loading global macros for SubstanceAirEd
+[0030.11] Heading: --------------------CustomGame - Release--------------------
+[0030.11] Log: New File, Existing Package (Package Untitled_13, Package customgame)
+[0030.11] Log: Loading global macros for CustomGame
+[0030.11] Heading: --------------------UDKBase - Release--------------------
+[0030.12] Log: New File, Existing Package (Package Untitled_14, Package UDKBase)
+[0030.17] Log: Loading global macros for UDKBase
+[0030.19] Heading: --------------------AkAudio - Release--------------------
+[0030.19] Log: New File, Existing Package (Package Untitled_15, Package akaudio)
+[0030.21] Log: Loading global macros for AkAudio
+[0030.21] Heading: --------------------PlatformCommon - Release--------------------
+[0030.21] Log: New File, Existing Package (Package Untitled_16, Package platformcommon)
+[0030.23] Log: Loading global macros for PlatformCommon
+[0030.24] Heading: --------------------TgGame - Release--------------------
+[0030.24] Log: New File, Existing Package (Package Untitled_17, Package tggame)
+[0030.28] Log: Loading global macros for TgGame
+[0030.29] Heading: --------------------TgClient - Release--------------------
+[0030.29] Log: New File, Existing Package (Package Untitled_18, Package tgclient)
+[0030.30] Log: Loading global macros for TgClient
+[0030.30] Heading: --------------------TgMod - Release--------------------
+[0030.30] Log: Analyzing...
+[0030.30] Log: Loading global macros for TgMod
+[0030.31] Log: Success: Compiled 573 line(s), 50 statement(s).
+
+[0030.31] Log: Scripts successfully compiled - saving package 'D:\TgUDK\Binaries\Win32\..\..\UDKGame\Script\TgMod.u'
+[0030.34] Log: Save=28.993000
+[0030.34] Log: Moving '..\..\UDKGame\Script\TgMod_save.tmp' to '..\..\UDKGame\Script\TgMod.u'
+[0030.34] Heading: --------------------Script - Release--------------------
+[0030.34] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\Script\Classes\*.uc
+[0030.34] Heading: --------------------TgMod.uc - Release--------------------
+[0030.34] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod.uc\Classes\*.uc
+[0030.34] Heading: --------------------TgMutator.uc - Release--------------------
+[0030.34] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMutator.uc\Classes\*.uc
+[0030.35] Heading: --------------------TgMod_DynamicMeshActor.uc - Release--------------------
+[0030.35] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod_DynamicMeshActor.uc\Classes\*.uc
+[0030.35] Heading: --------------------TgSeqAct_DebugLog.uc - Release--------------------
+[0030.35] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgSeqAct_DebugLog.uc\Classes\*.uc
+[0030.35] Heading: --------------------TgModEngine.uc - Release--------------------
+[0030.35] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModEngine.uc\Classes\*.uc
+[0030.35] Heading: --------------------TgModGameViewportClient.uc - Release--------------------
+[0030.35] Warning: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModGameViewportClient.uc\Classes\*.uc
+[0030.39] Log: 
+[0030.39] Log: Warning/Error Summary
+[0030.39] Log: ---------------------
+[0030.39] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\Script\Classes\*.uc
+[0030.39] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod.uc\Classes\*.uc
+[0030.39] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMutator.uc\Classes\*.uc
+[0030.39] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgMod_DynamicMeshActor.uc\Classes\*.uc
+[0030.40] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgSeqAct_DebugLog.uc\Classes\*.uc
+[0030.40] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModEngine.uc\Classes\*.uc
+[0030.40] Log: Warning, Can't find files matching D:\TgUDK\Binaries\Win32\..\..\Development\Src\TgModGameViewportClient.uc\Classes\*.uc
+[0030.40] Log: 
+[0030.40] Log: Success - 0 error(s), 7 warning(s)
+[0030.40] Log: 
+Execution of commandlet took:  3.19 seconds
+[0030.40] Exit: Preparing to exit.
+[0030.44] Exit: Object subsystem successfully closed.
+[0030.46] Log: Shutting down FaceFX...
+[0030.46] Log: FaceFX shutdown.
+[0030.46] Exit: Exiting.
+[0030.46] Log: Log file closed, 03/19/26 20:45:58
